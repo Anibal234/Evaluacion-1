@@ -1,0 +1,463 @@
+/* ================================================
+   HOJA DE ESTILOS EXTERNA - DEPORTES EXTREMOS
+   Criterio #3: Separación HTML/CSS
+   Criterio #4: Selectores CSS3
+   Criterio #6: Diseño Responsivo Mobile-First
+   ================================================ */
+
+/* ===== RESET Y ESTILOS BASE (Mobile-First) ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Selectores de tipo - CRITERIO #4 */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #ff6b35;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  color: #ff6b35;
+  margin-top: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+  color: #ff6b35;
+  margin-top: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== HEADER Y NAVEGACIÓN ===== */
+header {
+  background: linear-gradient(135deg, #001a4d 0%, #003d99 100%);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #e0e0e0;
+  margin-bottom: 0;
+}
+
+/* Selectores de tipo para navegación */
+nav {
+  background-color: #0052cc;
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Combinador descendiente: nav a - CRITERIO #4 */
+nav a {
+  display: block;
+  padding: 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Pseudo-clase :hover y :focus - CRITERIO #4 */
+nav a:hover,
+nav a:focus {
+  background-color: #d90429;
+  border-bottom-color: white;
+  outline: 2px solid white;
+}
+
+/* Media query para navegación horizontal en tablet/desktop */
+@media (min-width: 768px) {
+  nav {
+    display: flex;
+    overflow-x: auto;
+    padding: 0 1rem;
+  }
+
+  nav a {
+    padding: 1rem 1.5rem;
+    border-bottom: 3px solid transparent;
+    border-radius: 4px 4px 0 0;
+    display: inline-block;
+    white-space: nowrap;
+  }
+}
+
+/* ===== MAIN Y CONTENIDO GENERAL ===== */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Selectores de clase - CRITERIO #4 */
+.hero-section {
+  background: linear-gradient(rgba(0, 26, 77, 0.7), rgba(0, 26, 77, 0.7)),
+              url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 4rem 1rem;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 3rem;
+}
+
+.hero-section h2 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  text-align: center;
+}
+
+.destinations-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+/* Selectores de clase para destinos - CRITERIO #4 */
+.destination-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.destination-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.destination-content {
+  padding: 1.5rem;
+}
+
+.destination-content h2 {
+  margin-top: 0;
+}
+
+.highlights {
+  background-color: #f0f4ff;
+  padding: 1rem;
+  border-left: 4px solid #0052cc;
+  margin: 1rem 0;
+  border-radius: 4px;
+}
+
+.highlights h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.highlights ul {
+  margin-left: 1.5rem;
+  padding-left: 0;
+}
+
+.highlights li {
+  margin-bottom: 0.5rem;
+  color: #003d99;
+  font-weight: 500;
+}
+
+/* Selector de atributo para región - CRITERIO #4 */
+.destination-card[data-region] {
+  border-top: 4px solid #d90429;
+}
+
+/* ===== FORMULARIO DE RESERVA ===== */
+.booking-section {
+  background-color: #f0f4ff;
+  padding: 2rem 1rem;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.booking-section h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Selectores de tipo para formulario */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #003d99;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #0052cc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: 'Roboto', Arial, sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #d90429;
+  box-shadow: 0 0 8px rgba(217, 4, 41, 0.2);
+}
+
+button {
+  background: linear-gradient(135deg, #0052cc 0%, #003d99 100%);
+  color: white;
+  padding: 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+button:focus {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 82, 204, 0.3);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #001a4d;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+  border-top: 4px solid #d90429;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+footer a {
+  color: #a8d5ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover,
+footer a:focus {
+  color: #d90429;
+  text-decoration: underline;
+}
+
+/* ===== MEDIA QUERIES - TABLET (600px) ===== */
+@media (min-width: 600px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .hero-section {
+    padding: 5rem 2rem;
+  }
+
+  .destinations-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booking-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .booking-form button {
+    grid-column: 1 / -1;
+  }
+
+  main {
+    padding: 2rem;
+  }
+}
+
+/* ===== MEDIA QUERIES - DESKTOP (1024px) ===== */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 2.2rem;
+  }
+
+  .destinations-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .booking-form {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 800px;
+    gap: 2rem;
+  }
+
+  .booking-form textarea {
+    grid-column: 1 / -1;
+  }
+
+  .booking-form button {
+    grid-column: 1 / -1;
+    max-width: 200px;
+    margin: 0 auto;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+}
+
+/* ===== UNIDADES RELATIVAS - CRITERIO #6 ===== */
+/* Font-size en rem, width en %, márgenes en rem */
+html {
+  font-size: 16px; /* Base para cálculos rem */
+}
+
+/* Hero section en viewport width - CRITERIO #6 */
+.hero-section {
+  min-height: 40vw;
+}
+
+/* ===== ACCESIBILIDAD ===== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Mejorar contraste en links */
+a {
+  color: #0052cc;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #003d99;
+}
+
+/* ===== EJEMPLOS COMENTADOS DE CSS INTERNO ===== */
+/* 
+  EJEMPLO DE ESTILOS INTERNOS (podría ir en <style> dentro del HTML):
+  
+  <style>
+    body {
+      background-color: #f9f9f9;
+      font-family: Arial, sans-serif;
+    }
+    
+    .featured {
+      color: #d90429;
+      font-weight: bold;
+    }
+    
+    #intro {
+      font-size: 1.2rem;
+      line-height: 1.8;
+    }
+  </style>
+*/
+
+/* ===== EJEMPLOS COMENTADOS DE CSS INLINE ===== */
+/*
+  EJEMPLO DE ESTILOS INLINE (podría ir directamente en elementos HTML):
+  
+  <h1 style="color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); letter-spacing: 1px;">
+    Turismo en Chile
+  </h1>
+  
+  <p style="font-size: 1.1rem; color: #003d99; font-weight: bold; margin: 1rem 0;">
+    Bienvenido a nuestro sitio
+  </p>
+  
+  <button style="background-color: #d90429; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 4px; cursor: pointer;">
+    Reservar Ahora
+  </button>
+*/

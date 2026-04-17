@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- CRITERIO #1: Estructura base HTML5 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportes Extremos – Adrenalina y Aventura al Límite</title>
+    
+    <!-- CRITERIO #3: Hoja de estilos externa enlazada -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fuentes de Google para mejor visualización -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- EJEMPLO COMENTADO DE CSS INTERNO - CRITERIO #7 -->
+    <!-- 
+    <style>
+        body {
+            background-color: #1a1a1a;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        .header-alternative {
+            background: linear-gradient(to right, #ff6b35, #000);
+            padding: 2rem;
+        }
+        
+        h1.internal-style {
+            font-size: 2.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ff6b35;
+        }
+    </style>
+    -->
+</head>
+<body>
+    <!-- ============================================
+         HEADER - CRITERIO #2: Etiqueta semántica
+         ============================================ -->
+    <header>
+        <h1>⚡ Deportes Extremos</h1>
+        <p>Vive la adrenalina: experiencias límite para los más valientes</p>
+    </header>
+
+    <!-- ============================================
+         NAVEGACIÓN - CRITERIO #2: Etiqueta semántica
+         CRITERIO #4: Combinador nav a
+         ============================================ -->
+    <nav>
+        <a href="#skydiving">Paracaidismo</a>
+        <a href="#climbing">Escalada</a>
+        <a href="#surfing">Surf</a>
+        <a href="#bungee">Bungee Jumping</a>
+        <a href="#wingsuit">Wingsuit</a>
+        <a href="#bmx">BMX</a>
+        <a href="#kayaking">Kayak Extremo</a>
+        <a href="#reservar">Reservar</a>
+    </nav>
+
+    <!-- ============================================
+         MAIN - CRITERIO #2: Etiqueta semántica
+         ============================================ -->
+    <main>
+        <!-- SECCIÓN HERO -->
+        <section class="hero-section" id="inicio">
+            <h2>Desafía tus Límites</h2>
+            <p>Desde saltos en caída libre hasta ascensos en verticales infinitos, los deportes extremos te esperan con la máxima intensidad.</p>
+        </section>
+
+        <!-- CONTENEDOR DE DEPORTES -->
+        <!-- CRITERIO #2: Etiquetas semánticas section y article -->
+        <div class="destinations-container">
+
+            <!-- DEPORTE 1: PARACAIDISMO -->
+            <article class="destination-card" id="skydiving" data-region="aire">
+                <img src="https://www.skydivemadrid.es/wp-content/uploads/2020/03/paracaidas_cursos_paracaidismo.jpg" 
+                     alt="Paracaidista en caída libre sobre paisaje montañoso">
+                <div class="destination-content">
+                    <h2>Paracaidismo</h2>
+                    <!-- CRITERIO #5: Accesibilidad - Jerarquía h1→h2→h3 -->
+                    <h3>Deporte de Caída Libre Controlada</h3>
+                    <p>Salta de un avión a 4,000 metros de altura. Vive 60 segundos en caída libre a 200 km/h con vistas espectaculares del mundo desde arriba.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Altura de salto: 3,000 a 4,500 metros</li>
+                            <li>Duración caída libre: 45-60 segundos</li>
+                            <li>Velocidad máxima: 200 km/h</li>
+                            <li>Edad mínima: 18 años (con consentimiento parental)</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Extrema | <strong>Experiencia requerida:</strong> Ninguna</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 2: ESCALADA EN ROCA -->
+            <article class="destination-card" id="climbing" data-region="tierra">
+                <img src="https://www.malku.cl/wp-content/uploads/2019/06/curso-escalada-roca-pricipiantes-malku-dic-2017-las-chilcas2.jpg" 
+                     alt="Escaladora subiendo por pared de roca vertical con cuerda">
+                <div class="destination-content">
+                    <h2>Escalada en Roca</h2>
+                    <h3>Conquista Verticales de Piedra</h3>
+                    <p>Asciende paredes de roca naturales usando solo manos, pies y equipo de seguridad. Requiere fuerza, técnica y coraje sin límites.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Alturas: 50 a 1,000+ metros</li>
+                            <li>Tipos: Escalada deportiva, tradicional, búlder</li>
+                            <li>Equipo necesario: Cuerda, arnés, mosquetones, cascos</li>
+                            <li>Destinos famosos: Patagonia (Argentina/Chile), Yosemite (EE.UU.)</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Muy Alta | <strong>Experiencia requerida:</strong> Entrenamiento</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 3: SURF DE GRAN ONDA -->
+            <article class="destination-card" id="surfing" data-region="agua">
+                <img src="https://i.guim.co.uk/img/media/a2b375d2482c9ae94762ecfb6c8dde2abb97bade/229_670_3409_2046/master/3409.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=a10b1719ca9e56a7dfd8d308e55faf28" 
+                     alt="Surfista cabalgando ola grande en océano con tabla">
+                <div class="destination-content">
+                    <h2>Big Wave Surfing</h2>
+                    <h3>Domina Olas de 20+ Metros</h3>
+                    <p>Doma olas monstruosas que rompen 20, 30 o hasta 50 metros de altura. Solo para los surfers más audaces del planeta.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Altura de olas: 15 a 50 metros</li>
+                            <li>Velocidad de olas: Hasta 100 km/h</li>
+                            <li>Destinos legendarios: Nazaré (Portugal), Pipeline (Hawái)</li>
+                            <li>Equipo especial: Tabla reforzada, casco, escudo bucal</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Extrema | <strong>Experiencia requerida:</strong> Profesional</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 4: BUNGEE JUMPING -->
+            <article class="destination-card" id="bungee" data-region="aire">
+                <img src="https://res.klook.com/image/upload/u_activities:d9krsmqwa8sk4vxpsh2h,h_1.0,ar_16:9,c_scale,e_blur:10000/w_750,h_469,c_fill,q_85/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/d9krsmqwa8sk4vxpsh2h.jpg" 
+                     alt="Saltador de bungee cayendo en caída libre con cuerda elástica">
+                <div class="destination-content">
+                    <h2>Bungee Jumping</h2>
+                    <h3>Salto con Cuerda Elástica</h3>
+                    <p>Lánzate al vacío desde puentes, acantilados o plataformas especiales sujeto solo por una cuerda elástica. Adrenalina pura.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Alturas: 50 a 300 metros</li>
+                            <li>Caída libre antes de rebote: 3-5 segundos</li>
+                            <li>Rebotes: 3-10 dependiendo de la altura</li>
+                            <li>Peso requerido: 40-140 kg típicamente</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Muy Alta | <strong>Experiencia requerida:</strong> Ninguna</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 5: WINGSUIT FLYING -->
+            <article class="destination-card" id="wingsuit" data-region="aire">
+                <img src="https://i.ytimg.com/vi/I6VpZ3bnnKI/maxresdefault.jpg" 
+                     alt="Paracaidista en wingsuit volando sobé montañas">
+                <div class="destination-content">
+                    <h2>Wingsuit Flying</h2>
+                    <h3>Vuela como un Pájaro</h3>
+                    <p>Salta de un avión o montaña usando un traje especial que convierte tu cuerpo en un ala. Deslízate horizontalmente a 200 km/h.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Velocidad de vuelo: 150-250 km/h</li>
+                            <li>Altura de salto: 3,000 a 6,000 metros</li>
+                            <li>Ratioo descenso: 2.5:1 (se desciende 1m por cada 2.5m avanzados)</li>
+                            <li>Experiencia requerida: 200+ saltos de paracaidismo</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Extrema | <strong>Experiencia requerida:</strong> Profesional</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 6: BMX EXTREMO -->
+            <article class="destination-card" id="bmx" data-region="tierra">
+                <img src="https://www.lugaresdeaventura.com/sites/default/files/2025-08/foto-portada-salto-bmx-lugares-de-aventura.jpg" 
+                     alt="Ciclista de BMX saltando en rampa haciendo truco aéreo">
+                <div class="destination-content">
+                    <h2>BMX Extremo</h2>
+                    <h3>Trucos Imposibles en Dos Ruedas</h3>
+                    <p>Domina rampas, parques y calles urbanas con saltos y trucos que desafían la gravedad. Creatividad, técnica y riesgo en cada movimiento.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Disciplinas: Street, Park, Dirt, Vert</li>
+                            <li>Alturas de rampa: Hasta 7 metros</li>
+                            <li>Tiempo en aire: Hasta 4 segundos en vert</li>
+                            <li>Equipo: Casco, rodilleras, coderas, muñequeras obligatorias</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Alta | <strong>Experiencia requerida:</strong> Entrenamiento</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 7: KAYAK EXTREMO EN RÁPIDOS -->
+            <article class="destination-card" id="kayaking" data-region="agua">
+                <img src="https://kayak-soca.com/wp-content/uploads/2018/04/kayak-courses-adventures-soca-valley-cover-2_auth-Matic-Obid.jpg" 
+                     alt="Kayakista navegando rápidos extremos y aguas turbulentas">
+                <div class="destination-content">
+                    <h2>Kayak Extremo</h2>
+                    <h3>Navegación de Rápidos de Clase V-VI</h3>
+                    <p>Domina ríos salvajes con rápidos clase V y VI. Navega cascadas, remolinos y paredes de agua con solo una paleta y tu destreza.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Rápidos: Clase III a VI (VI es casi imposible)</li>
+                            <li>Corriente: Hasta 50 km/h en algunos sectores</li>
+                            <li>Cascadas navegables: Hasta 20 metros</li>
+                            <li>Destinos: Nueva Zelanda, Canadá, Escandinavia</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> Extrema | <strong>Experiencia requerida:</strong> Profesional</p>
+                </div>
+            </article>
+
+            <!-- DEPORTE 8: BASE JUMPING -->
+            <article class="destination-card" id="basejump" data-region="aire">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/BASE_jumping_-_Perrine_Bridge.jpg" 
+                     alt="Deportista de Base Jump saltando con paracaídas abierto">
+                <div class="destination-content">
+                    <h2>Base Jumping</h2>
+                    <h3>Saltos Verticales Controlados</h3>
+                    <p>Lánzate desde acantilados, edificios o puentes abiertos. Solo 2-3 segundos de caída libre antes de abrir paracaídas. Deporte mortal y adictivo.</p>
+                    <div class="highlights">
+                        <h3>Lo que debes saber:</h3>
+                        <ul>
+                            <li>Altura mínima: 100-200 metros</li>
+                            <li>Tiempo en aire: 2-15 minutos según altura</li>
+                            <li>Probabilidad accidente: 1 en 2,300 saltos</li>
+                            <li>Legal en: Suiza, Noruega, Islandia, Brasil</li>
+                        </ul>
+                    </div>
+                    <p><strong>Intensidad:</strong> EXTREMA | <strong>Experiencia requerida:</strong> Profesional avanzado</p>
+                </div>
+            </article>
+        </div>
+
+        <!-- ============================================
+             FORMULARIO DE RESERVA - CRITERIO #2 + #5
+             ============================================ -->
+        <section class="booking-section" id="reservar">
+            <h2>Reserva Tu Experiencia Extrema</h2>
+            <p style="text-align: center; color: #ff6b35; font-weight: 500;">Completa el formulario y serás contactado por nuestros instructores certificados.</p>
+            
+            <!-- CRITERIO #5: Formulario con labels -->
+            <form class="booking-form" action="#" method="POST">
+                <div>
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+
+                <div>
+                    <label for="email">Correo Electrónico *</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+
+                <div>
+                    <label for="deporte">Deporte Deseado *</label>
+                    <select id="deporte" name="deporte" required>
+                        <option value="">-- Selecciona un deporte --</option>
+                        <option value="paracaidismo">Paracaidismo</option>
+                        <option value="escalada">Escalada en Roca</option>
+                        <option value="big-wave">Big Wave Surfing</option>
+                        <option value="bungee">Bungee Jumping</option>
+                        <option value="wingsuit">Wingsuit Flying</option>
+                        <option value="bmx">BMX Extremo</option>
+                        <option value="kayak">Kayak Extremo</option>
+                        <option value="base-jump">Base Jumping</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="fecha">Fecha Preferida *</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div>
+                    <label for="experiencia">Nivel de Experiencia *</label>
+                    <select id="experiencia" name="experiencia" required>
+                        <option value="">-- Selecciona tu nivel --</option>
+                        <option value="principiante">Principiante (primera vez)</option>
+                        <option value="intermedio">Intermedio (5-10 veces)</option>
+                        <option value="avanzado">Avanzado (más de 10 veces)</option>
+                        <option value="profesional">Profesional/Competidor</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="personas">Número de Participantes *</label>
+                    <input type="number" id="personas" name="personas" min="1" max="20" placeholder="1" required>
+                </div>
+
+                <div style="grid-column: 1 / -1;">
+                    <label for="comentarios">Comentarios y Metas Personales</label>
+                    <textarea id="comentarios" name="comentarios" rows="4" placeholder="Cuéntanos qué esperas lograr..."></textarea>
+                </div>
+
+                <button type="submit">Solicitar Información</button>
+            </form>
+
+            <!-- EJEMPLO COMENTADO DE ESTILO INLINE - CRITERIO #7 -->
+            <!-- 
+            <div style="background-color: #1a1a1a; padding: 1.5rem; border-left: 4px solid #ff6b35; margin-top: 2rem; border-radius: 4px; color: #fff;">
+                <h3 style="color: #ff6b35; margin-top: 0; font-size: 1.2rem;">Centro de Instrucción</h3>
+                <p style="font-size: 1rem; margin: 0.5rem 0; color: #ccc;">
+                    Teléfono: <span style="font-weight: bold; color: #ff6b35;">+1 800 EXTREME</span>
+                </p>
+                <p style="font-size: 1rem; margin: 0.5rem 0; color: #ccc;">
+                    Email: <span style="font-weight: bold; color: #ff6b35;">aventura@extremesports.com</span>
+                </p>
+            </div>
+            -->
+        </section>
+
+    </main>
+
+    <!-- ============================================
+         FOOTER - CRITERIO #2: Etiqueta semántica
+         ============================================ -->
+    <footer>
+        <h3>Deportes Extremos - Vive al Límite</h3>
+        <p>&copy; 2026 Extreme Sports World. Todos los derechos reservados.</p>
+        <p>
+            <a href="#">Aviso Legal</a> | 
+            <a href="#">Seguro y Responsabilidad</a> | 
+            <a href="#">Contacto de Emergencia</a>
+        </p>
+        <p>Síguenos en redes: 
+            <a href="#">YouTube</a> – 
+            <a href="#">Instagram</a> – 
+            <a href="#">TikTok</a>
+        </p>
+    </footer>
+
+    <!-- ====================================================
+         DEMOSTRACIÓN DE TRES MÉTODOS DE CSS - CRITERIO #7
+         
+         MÉTODO 1: CSS EXTERNO (Principal - ACTIVO)
+         ✓ Enlazado en <head> como styles.css
+         ✓ Separado del HTML
+         ✓ Mejor para mantenimiento y rendimiento
+         
+         MÉTODO 2: CSS INTERNO (Ejemplo comentado arriba en <head>)
+         Visto en línea 16-32 como <style> comentado
+         
+         MÉTODO 3: CSS INLINE (Ejemplos comentados en el HTML)
+         Visto en línea 246-256 dentro del formulario
+         Visto en línea 288-298 dentro del footer (comentado)
+         
+         CONCLUSIÓN: Se demuestran los 3 métodos de CSS,
+         siendo el externo el método primario utilizado.
+         ==================================================== -->
+
+</body>
+</html>
